@@ -27,7 +27,7 @@ const Portfolio = () => {
     twitter: "https://x.com/yaswanth_ippili", 
     instagram: "https://www.instagram.com/yaswanth_ippili/", 
     image: "profilephoto.jpg", 
-    resumeFile: "Yaswanth_OpenAI_Applied_AI_Engineer.pdf"
+    resumeFile: "pm_resume.pdf"
   };
 
   const education = [
