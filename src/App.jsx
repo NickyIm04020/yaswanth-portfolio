@@ -17,8 +17,8 @@ const Portfolio = () => {
   // Resume & Personal Data
   const profile = {
     name: "Yaswanth Kumar Ippili",
-    role: "AI Engineer · Applied AI Engineer",
-    tagline: "Building reliable AI systems that move from prototype to useful product.",
+    role: "AI Engineer / Applied AI Engineer",
+    tagline: "Building reliable AI systems from prototype to production-ready product.",
     about: "I build applied AI systems across retrieval, agents, model integrations, and evaluation. My work focuses on the engineering details that make AI useful in practice: grounded outputs, structured interfaces, failure recovery, access controls, observability, and clear human workflows.",
     location: "Bhubaneswar, India",
     email: "yaswanthippili100@gmail.com",
