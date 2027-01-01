@@ -349,9 +349,9 @@ const projects = [
       <main className="max-w-7xl mx-auto px-6">
         
         {/* Hero Section */}
-        <section id="home" className="hero-section min-h-0 lg:min-h-screen flex items-center justify-center py-24 lg:py-20">
-          <div className="w-full flex flex-col-reverse items-center justify-center gap-8 lg:gap-10">
-            <div className="w-full max-w-3xl space-y-8 text-center">
+        <section id="home" className="hero-section min-h-0 lg:min-h-screen flex items-start lg:items-center justify-center pt-28 pb-20 lg:py-20">
+          <div className="w-full flex flex-col-reverse lg:flex-row items-center justify-between gap-8 lg:gap-12 xl:gap-20">
+            <div className="flex-1 space-y-8 text-center lg:text-left">
               <div className="space-y-4">
                 <span className={`inline-block px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide uppercase border ${theme.border} ${theme.textMuted}`}>
                   Available for opportunities
@@ -361,10 +361,10 @@ const projects = [
                   <span className={theme.textMuted}>{profile.name.split(' ').slice(1).join(' ')}</span>
                 </h1>
               </div>
-              <p className={`text-xl md:text-2xl ${theme.textMuted} font-light leading-relaxed max-w-xl mx-auto`}>
+              <p className={`text-xl md:text-2xl ${theme.textMuted} font-light leading-relaxed max-w-xl mx-auto lg:mx-0`}>
                 {profile.tagline}
               </p>
-              <div className="flex flex-col sm:flex-row gap-4 pt-6 justify-center">
+              <div className="flex flex-col sm:flex-row gap-4 pt-6 justify-center lg:justify-start">
                 <button onClick={() => scrollToSection('projects')} className={`px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-2 transition-all transform hover:-translate-y-1 ${theme.buttonPrimary}`}>
                   View Work <ArrowRight size={18} />
                 </button>
