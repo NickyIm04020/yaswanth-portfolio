@@ -314,7 +314,7 @@ const projects = [
   );
 
   return (
-    <div className={`min-h-screen font-sans selection:bg-zinc-200 selection:text-black transition-colors duration-500 ${theme.bg}`}>
+    <div className={`min-h-0 md:min-h-screen font-sans selection:bg-zinc-200 selection:text-black transition-colors duration-500 ${theme.bg}`}>
       
       {/* Navigation */}
       <nav className={`fixed top-0 left-0 right-0 z-50 backdrop-blur-xl border-b transition-colors duration-500 ${theme.navBg} ${theme.border}`}>
@@ -349,7 +349,7 @@ const projects = [
       <main className="max-w-7xl mx-auto px-6">
         
         {/* Hero Section */}
-        <section id="home" className="min-h-0 md:min-h-screen flex items-start md:items-center justify-center pt-28 pb-20 md:py-20">
+        <section id="home" className="hero-section min-h-0 md:min-h-screen flex items-start md:items-center justify-center pt-28 pb-20 md:py-20">
           <div className="w-full flex flex-col-reverse md:flex-row items-center justify-between gap-8 md:gap-12 lg:gap-20">
             <div className="flex-1 space-y-8 text-center md:text-left">
               <div className="space-y-4">

@@ -56,6 +56,11 @@
     overflow-x: hidden;
   }
 
+  .hero-section {
+    min-height: auto !important;
+    height: auto !important;
+  }
+
   button,
   a {
     -webkit-tap-highlight-color: transparent;
