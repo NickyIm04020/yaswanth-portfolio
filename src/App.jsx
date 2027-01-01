@@ -349,31 +349,31 @@ const projects = [
       <main className="max-w-7xl mx-auto px-6">
         
         {/* Hero Section */}
-        <section id="home" className="hero-section min-h-0 lg:min-h-screen flex items-start lg:items-center justify-center pt-28 pb-20 lg:py-20">
-          <div className="w-full flex flex-col-reverse lg:flex-row items-center justify-between gap-8 lg:gap-12 xl:gap-20">
-            <div className="flex-1 space-y-8 text-center lg:text-left">
+        <section id="home" className="hero-section min-h-0 lg:min-h-screen flex items-center justify-center py-24 lg:py-20">
+          <div className="w-full flex flex-row items-center justify-between gap-3 sm:gap-8 lg:gap-12 xl:gap-20">
+            <div className="min-w-0 flex-1 space-y-5 sm:space-y-8 text-left">
               <div className="space-y-4">
                 <span className={`inline-block px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide uppercase border ${theme.border} ${theme.textMuted}`}>
                   Available for opportunities
                 </span>
-                <h1 className={`text-5xl sm:text-6xl lg:text-8xl font-extrabold tracking-tighter ${theme.text} leading-[1.1]`}>
+                <h1 className={`text-3xl sm:text-6xl lg:text-8xl font-extrabold tracking-tighter ${theme.text} leading-[1.1]`}>
                   {profile.name.split(' ')[0]} <br />
                   <span className={theme.textMuted}>{profile.name.split(' ').slice(1).join(' ')}</span>
                 </h1>
               </div>
-              <p className={`text-xl md:text-2xl ${theme.textMuted} font-light leading-relaxed max-w-xl mx-auto lg:mx-0`}>
+              <p className={`text-sm sm:text-xl md:text-2xl ${theme.textMuted} font-light leading-relaxed max-w-xl`}>
                 {profile.tagline}
               </p>
-              <div className="flex flex-col sm:flex-row gap-4 pt-6 justify-center lg:justify-start">
-                <button onClick={() => scrollToSection('projects')} className={`px-8 py-4 rounded-xl font-bold flex items-center justify-center gap-2 transition-all transform hover:-translate-y-1 ${theme.buttonPrimary}`}>
+              <div className="flex flex-col sm:flex-row gap-2 sm:gap-4 pt-3 sm:pt-6">
+                <button onClick={() => scrollToSection('projects')} className={`px-3 sm:px-8 py-3 sm:py-4 rounded-xl text-xs sm:text-base font-bold flex items-center justify-center gap-2 transition-all transform hover:-translate-y-1 ${theme.buttonPrimary}`}>
                   View Work <ArrowRight size={18} />
                 </button>
-                <button onClick={() => scrollToSection('contact')} className={`px-8 py-4 rounded-xl font-bold border transition-all hover:bg-zinc-50 ${theme.buttonSecondary}`}>
+                <button onClick={() => scrollToSection('contact')} className={`px-3 sm:px-8 py-3 sm:py-4 rounded-xl text-xs sm:text-base font-bold border transition-all hover:bg-zinc-50 ${theme.buttonSecondary}`}>
                   Get in Touch
                 </button>
               </div>
             </div>
-            <div className="w-56 h-56 sm:w-72 sm:h-72 lg:w-[28rem] lg:h-[28rem] flex-shrink-0">
+            <div className="w-32 h-40 sm:w-72 sm:h-72 lg:w-[28rem] lg:h-[28rem] flex-shrink-0">
                <SpotlightCard className="w-full h-full p-0 overflow-hidden !rounded-[2rem]" noHover>
                   {!imageError ? (
                     <img 
