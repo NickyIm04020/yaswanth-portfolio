@@ -72,39 +72,39 @@ const Portfolio = () => {
 const projects = [
   {
     id: 1,
-    title: "ChatPDF Pro",
-    category: "AI & RAG",
-    description: "Built an LLM-powered QA system for 300+ documents. Integrated LangChain with Pinecone for semantic search, achieving 89% QA accuracy.",
-    metrics: ["<6s Ingestion Time", "89% Accuracy"],
-    tags: ["Python", "GPT-4", "FastAPI", "Product Strategy"],
-    link: "https://github.com/NickyIm04020/ChatPDF-Pro"
+    title: "Relay Support Agent",
+    category: "Applied AI & Operations",
+    description: "Standalone support workspace that classifies requests, retrieves policy and order context, drafts replies, and requires human approval before customer-facing actions.",
+    metrics: ["75 Tests", "40 Offline Scenarios"],
+    tags: ["Python", "FastAPI", "LangGraph", "SQLite"],
+    link: "https://github.com/NickyIm04020/Customer-Support-Action-Agent"
   },
   {
     id: 2,
-    title: "DevAssistant AI",
-    category: "Developer Tools",
-    description: "Created a CLI tool analyzing Java error logs to suggest fixes. Processed 150+ test cases, improving debugging speed significantly.",
-    metrics: ["40% Faster Debugging", "+25% Test Coverage"],
-    tags: ["Java", "GenAI", "CLI", "User Experience"],
-    link: "https://github.com/NickyIm04020/Dev-Assistant-AI"
+    title: "ChatPDF Pro",
+    category: "Document Intelligence",
+    description: "Workspace-scoped document Q&A API with persistent ingestion jobs, hybrid dense/keyword retrieval, page citations, structured citation checks, and deletion cleanup.",
+    metrics: ["14 Regression Tests", "Recall Evaluation Runner"],
+    tags: ["Python", "FastAPI", "LangChain", "Pinecone"],
+    link: "https://github.com/NickyIm04020/ChatPDF-Pro"
   },
   {
     id: 3,
-    title: "Atlas_AI",
-    category: "AI Assistant",
-    description: "Built an AI-powered assistant project focused on intelligent task handling, workflow automation, and guided user interactions.",
-    metrics: ["AI Workflow Automation", "Smart Assistance"],
-    tags: ["Python", "AI", "Automation", "OpenAI API"],
-    link: "https://github.com/NickyIm04020/Atlas_AI"
+    title: "LLM Reliability Gateway",
+    category: "AI Infrastructure",
+    description: "Typed inference gateway for OpenAI and Anthropic deployments with bounded retries, provider fallback, deadlines, structured output validation, redacted traces, and operator metrics.",
+    metrics: ["22 Tests", "100/100 Fallback Recovery"],
+    tags: ["Python", "FastAPI", "LiteLLM", "PostgreSQL", "Redis"],
+    link: "https://github.com/NickyIm04020/LLM-Reliability-Evaluation-Gateway"
   },
   {
     id: 4,
-    title: "HealthRiskAI",
-    category: "Healthcare ML",
-    description: "Deployed a predictive disease risk scoring pipeline using NHANES/MIMIC-III data. Applied SHAP for interpretable AI insights.",
-    metrics: ["0.92 AUC-ROC", "0.12 Brier Score"],
-    tags: ["AWS Lambda", "XGBoost", "Healthcare Data"],
-    link: "https://github.com/NickyIm04020/HealthRiskAI"
+    title: "Atlas AI",
+    category: "AI Product",
+    description: "Conversational travel planning product that turns preferences into editable itineraries, supports schedule changes, recalculates budgets, and presents map-based trip context.",
+    metrics: ["Editable Itineraries", "Budget Recalculation"],
+    tags: ["Next.js", "TypeScript", "Gemini", "Mapbox"],
+    link: "https://github.com/NickyIm04020/Atlas_AI"
   },
   {
     id: 5,
@@ -117,12 +117,12 @@ const projects = [
   },
   {
     id: 6,
-    title: "NorthPole_OS",
-    category: "AI Dashboard",
-    description: "A mission-control dashboard for Santa's R&D. Utilizes OpenAI to analyze natural language wish lists and automatically converts them into technical engineering tickets, complexity scores, and resource allocation charts.",
-    metrics: ["NLP-to-Spec Automation", "Dynamic Data Visualization"],
-    tags: ["Python", "Streamlit", "OpenAI API", "Pandas"],
-    link: "https://github.com/NickyIm04020/northpole-os"
+    title: "AI Integration Research",
+    category: "AI Product Research",
+    description: "Evidence-driven analysis of 100 SaaS applications across 10 categories, covering authentication, API access, MCP availability, integration blockers, and human-reviewed reconciliation.",
+    metrics: ["100 SaaS Applications", "10 Categories"],
+    tags: ["Python", "Pydantic", "Validation", "Research"],
+    link: "https://github.com/NickyIm04020/composio-ai-product-ops"
   },
   {
     id: 7,
