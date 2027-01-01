@@ -349,7 +349,7 @@ const projects = [
       <main className="max-w-7xl mx-auto px-6">
         
         {/* Hero Section */}
-        <section id="home" className="min-h-[calc(100vh-5rem)] md:min-h-screen flex items-center justify-center pt-20">
+        <section id="home" className="min-h-0 md:min-h-screen flex items-start md:items-center justify-center pt-28 pb-20 md:py-20">
           <div className="w-full flex flex-col-reverse md:flex-row items-center justify-between gap-8 md:gap-12 lg:gap-20">
             <div className="flex-1 space-y-8 text-center md:text-left">
               <div className="space-y-4">
