@@ -17,9 +17,9 @@ const Portfolio = () => {
   // Resume & Personal Data
   const profile = {
     name: "Yaswanth Kumar Ippili",
-    role: "Aspiring Product Manager",
-    tagline: "Bridging the gap between Engineering, Data, and User Experience.",
-    about: "I specialize in building LLM-driven tools, workflow automations, and MVP launches. With a strong technical foundation in AI and agile collaboration, I translate complex problems into scalable product strategies.",
+    role: "AI Engineer · Applied AI Engineer",
+    tagline: "Building reliable AI systems that move from prototype to useful product.",
+    about: "I build applied AI systems across retrieval, agents, model integrations, and evaluation. My work focuses on the engineering details that make AI useful in practice: grounded outputs, structured interfaces, failure recovery, access controls, observability, and clear human workflows.",
     location: "Bhubaneswar, India",
     email: "yaswanthippili100@gmail.com",
     linkedin: "https://linkedin.com/in/yaswanth-ippili",
@@ -27,7 +27,7 @@ const Portfolio = () => {
     twitter: "https://x.com/yaswanth_ippili", 
     instagram: "https://www.instagram.com/yaswanth_ippili/", 
     image: "profilephoto.jpg", 
-    resumeFile: "pm_resume.pdf"
+    resumeFile: "Yaswanth_OpenAI_Applied_AI_Engineer.pdf"
   };
 
   const education = [
@@ -37,35 +37,18 @@ const Portfolio = () => {
       degree: "Bachelor of Technology, Computer Science & Engineering",
       year: "2022 - Present",
       description: "Focusing on Data Science, AI, and Product Design."
-    },
-    {
-      id: 2,
-      school: "Tirumala Educational Institutions, Visakhapatnam",
-      degree: "Intermediate (+2)",
-      year: "2020 - 2022",
-      description: "Major in Sciences (Math, Physics, Chemistry). Built a robust technical foundation for engineering studies."
-    },
-    {
-      id: 3,
-      school: "Bhashyam Educational Institutions, Srikakulam",
-      degree: "Class 10",
-      year: "2019 - 2020",
-      description: "General Secondary Education. Graduated with a focus on Mathematics and Science fundamentals."
-    }
+      }
   ];
 
   const skillsData = {
-    "Product & Strategy": [
-      "Roadmapping", "Prioritization (RICE, Kano)", "Market Research", 
-      "A/B Testing", "Agile & Scrum", "Backlog Management", "User Stories"
+    "Applied AI": [
+      "LLM Applications", "RAG", "Agents", "Structured Outputs", "Prompt Design", "Model Evaluation", "Human-in-the-Loop"
     ],
-    "Analytics & Tools": [
-      "SQL (Basic)", "GA4", "Amplitude", "Mixpanel", "n8n", "Figma", 
-      "Miro", "Notion", "Jira", "Confluence", "Excel Automation"
+    "Engineering": [
+      "Python", "FastAPI", "Pydantic", "LangChain", "LangGraph", "LiteLLM", "TypeScript", "Next.js", "REST APIs", "SQL"
     ],
-    "Technical Awareness": [
-      "Python", "Java", "LangChain", "GPT APIs", "FastAPI", 
-      "XGBoost", "Pinecone", "SHAP", "Flask", "Git/GitHub"
+    "Reliability & Systems": [
+      "Provider Fallbacks", "Bounded Retries", "Request Tracing", "Idempotency", "Pinecone", "PostgreSQL", "Redis", "SQLite", "Docker", "GitHub Actions"
     ]
   };
 
@@ -138,24 +121,10 @@ const projects = [
   const experience = [
     {
       id: 1,
-      role: "Graphic Designer",
+      role: "Head of Design Operations & Growth",
       company: "E-Cell, IIIT Bhubaneswar",
       period: "Dec 2022 - Apr 2024",
-      description: "Led a 3-member team to deliver 30+ campaigns, supporting 10+ events and boosting student engagement by 40%. Built reusable design systems improving output turnaround by 35%."
-    },
-    {
-      id: 2,
-      role: "Product Management Simulation",
-      company: "Electronic Arts (EA) / Forage",
-      period: "Jun 2024 - Jun 2024",
-      description: "Improved retention forecast by 15% using feature prioritization; drafted Jira and stakeholder reports."
-    },
-    {
-      id: 3,
-      role: "Python Internship",
-      company: "Codsoft",
-      period: "May 2024 - Jun 2024",
-      description: "Developed three interactive python applications—a secure password generator, dynamic calculator, and responsive to-do list—during a focused Web Development internship."
+      description: "Led Design and Technical teams across 30+ engagement campaigns, coordinating stakeholders and delivery. Contributed to a 40% year-over-year increase in participation and reduced creative turnaround time by approximately 35% through reusable workflows."
     },
   ];
 
@@ -242,7 +211,7 @@ const projects = [
 
   useEffect(() => {
     const handleScroll = () => {
-      const sections = ['home', 'about', 'education', 'skills', 'experience', 'projects', 'articles', 'teardowns', 'documents', 'contact'];
+      const sections = ['home', 'about', 'education', 'skills', 'experience', 'projects', 'documents', 'contact'];
       const scrollPosition = window.scrollY + 100;
       for (const section of sections) {
         const element = document.getElementById(section);
@@ -354,7 +323,7 @@ const projects = [
             Yaswanth Ippili
           </div>
           <div className="hidden lg:flex items-center gap-8">
-            {['home', 'about', 'education', 'skills', 'experience', 'projects', 'teardowns', 'documents', 'contact'].map(item => <NavItem key={item} id={item} label={item.charAt(0).toUpperCase() + item.slice(1)} />)}
+            {['home', 'about', 'education', 'skills', 'experience', 'projects', 'documents', 'contact'].map(item => <NavItem key={item} id={item} label={item.charAt(0).toUpperCase() + item.slice(1)} />)}
             <ThemeSwitch />
           </div>
           <div className="flex items-center gap-4 lg:hidden">
@@ -369,7 +338,7 @@ const projects = [
         <div className={`fixed inset-0 z-[60] p-8 flex flex-col justify-center ${theme.bg}`}>
            <button onClick={() => setMobileMenuOpen(false)} className={`absolute top-6 right-6 ${theme.text}`}><X size={32} /></button>
            <div className="flex flex-col gap-8 text-3xl font-bold text-center">
-              {['home', 'about', 'education', 'skills', 'experience', 'projects', 'teardowns', 'documents', 'contact'].map(item => (
+              {['home', 'about', 'education', 'skills', 'experience', 'projects', 'documents', 'contact'].map(item => (
                 <button key={item} onClick={() => scrollToSection(item)} className={`capitalize ${theme.text}`}>{item}</button>
               ))}
            </div>
@@ -434,7 +403,7 @@ const projects = [
         {/* About Section */}
         <section id="about" className="py-24 lg:py-32 scroll-mt-20">
           <div className="max-w-4xl">
-            <SectionTitle title="About Me" subtitle="The journey from Code to Product." />
+            <SectionTitle title="About Me" subtitle="Applied AI engineering with product judgment." />
             <div className={`space-y-8 text-lg md:text-xl leading-relaxed font-light ${theme.textMuted}`}>
               <p>{profile.about}</p>
             </div>
@@ -467,7 +436,7 @@ const projects = [
 
         {/* Skills Section */}
         <section id="skills" className={`py-24 lg:py-32 scroll-mt-20 border-t border-dashed ${theme.divider}`}>
-           <SectionTitle title="Skills" subtitle="Tools and Frameworks I use to drive impact." />
+          <SectionTitle title="Skills" subtitle="Tools I use to build, evaluate, and operate AI systems." />
            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
              {Object.entries(skillsData).map(([category, skills]) => (
                <SpotlightCard key={category} className="h-full">
@@ -487,7 +456,7 @@ const projects = [
 
         {/* Experience Section */}
         <section id="experience" className={`py-24 lg:py-32 scroll-mt-20 border-t border-dashed ${theme.divider}`}>
-          <SectionTitle title="Experience" subtitle="My professional timeline." />
+          <SectionTitle title="Experience" subtitle="Leadership, delivery, and technical collaboration." />
           <div className="space-y-12">
             {experience.map((job) => (
               <SpotlightCard key={job.id} className="group">
@@ -542,6 +511,7 @@ const projects = [
           </div>
         </section>
 
+        {false && <>
         {/* Articles Section */}
         <section id="articles" className={`py-24 lg:py-32 scroll-mt-20 border-t border-dashed ${theme.divider}`}>
           <SectionTitle title="Articles" subtitle="Thoughts on Product Management & AI." />
@@ -600,6 +570,7 @@ const projects = [
             ))}
           </div>
         </section>
+        </>}
 
         {/* Documents Section */}
         <section id="documents" className={`py-24 lg:py-32 scroll-mt-20 border-t border-dashed ${theme.divider}`}>
@@ -634,7 +605,7 @@ const projects = [
         <section id="contact" className={`py-24 lg:py-32 scroll-mt-20 border-t border-dashed ${theme.divider}`}>
           <div className="max-w-2xl mx-auto text-center">
             <h2 className={`text-5xl font-bold mb-6 ${theme.text}`}>Let's Connect</h2>
-            <p className={`text-xl mb-12 ${theme.textMuted}`}>I'm currently looking for Product Management roles. <br />If you have an interesting problem to solve, I'd love to hear about it.</p>
+            <p className={`text-xl mb-12 ${theme.textMuted}`}>I'm currently looking for AI Engineer and Applied AI Engineer opportunities. <br />If you're building reliable AI products, I'd love to hear about the problem.</p>
             
             <div className="flex justify-center gap-8 mb-16">
               <a href={profile.linkedin} target="_blank" rel="noreferrer" className={`p-4 rounded-full border hover:scale-110 transition-transform ${theme.border} ${theme.text}`} aria-label="LinkedIn">
