@@ -8,7 +8,7 @@ import {
 const Portfolio = () => {
   // Theme & Mobile Menu State
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [isDarkMode, setIsDarkMode] = useState(false);
+  const [isDarkMode, setIsDarkMode] = useState(true);
   const [activeSection, setActiveSection] = useState('home');
 
   // Image Fallback State
@@ -349,14 +349,14 @@ const projects = [
       <main className="max-w-7xl mx-auto px-6">
         
         {/* Hero Section */}
-        <section id="home" className="min-h-screen flex items-center justify-center pt-20">
-          <div className="w-full flex flex-col-reverse md:flex-row items-center justify-between gap-12 lg:gap-20">
+        <section id="home" className="min-h-[calc(100vh-5rem)] md:min-h-screen flex items-center justify-center pt-20">
+          <div className="w-full flex flex-col-reverse md:flex-row items-center justify-between gap-8 md:gap-12 lg:gap-20">
             <div className="flex-1 space-y-8 text-center md:text-left">
               <div className="space-y-4">
                 <span className={`inline-block px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide uppercase border ${theme.border} ${theme.textMuted}`}>
                   Available for opportunities
                 </span>
-                <h1 className={`text-6xl lg:text-8xl font-extrabold tracking-tighter ${theme.text} leading-[1.1]`}>
+                <h1 className={`text-5xl sm:text-6xl lg:text-8xl font-extrabold tracking-tighter ${theme.text} leading-[1.1]`}>
                   {profile.name.split(' ')[0]} <br />
                   <span className={theme.textMuted}>{profile.name.split(' ').slice(1).join(' ')}</span>
                 </h1>
@@ -373,7 +373,7 @@ const projects = [
                 </button>
               </div>
             </div>
-            <div className="w-72 h-72 md:w-[28rem] md:h-[28rem] flex-shrink-0">
+            <div className="w-56 h-56 sm:w-72 sm:h-72 md:w-[28rem] md:h-[28rem] flex-shrink-0">
                <SpotlightCard className="w-full h-full p-0 overflow-hidden !rounded-[2rem]" noHover>
                   {!imageError ? (
                     <img 
@@ -479,8 +479,8 @@ const projects = [
               <SpotlightCard key={project.id} className="group">
                 <div className="flex flex-col lg:flex-row gap-12">
                   <div className="flex-1 space-y-6">
-                    <div className="flex items-center gap-4">
-                      <h3 className={`text-3xl font-bold ${theme.text}`}>
+                    <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 min-w-0">
+                      <h3 className={`text-3xl font-bold ${theme.text} break-words`}>
                         <a href={project.link} target="_blank" rel="noopener noreferrer" className="hover:underline decoration-blue-500 underline-offset-4 flex items-center gap-2">
                            {project.title}
                            <ExternalLink size={20} className="text-zinc-400" />
@@ -578,7 +578,7 @@ const projects = [
            <div className="grid grid-cols-1 gap-6">
               {documents.map((doc) => (
                  <SpotlightCard key={doc.id} className="group">
-                    <div className="flex items-center justify-between">
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-6">
                        <div className="flex items-center gap-4">
                           <div className={`p-3 rounded-lg ${isDarkMode ? 'bg-red-500/10 text-red-400' : 'bg-red-50 text-red-600'}`}>
                              <File size={24} />
