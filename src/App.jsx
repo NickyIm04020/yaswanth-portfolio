@@ -193,7 +193,7 @@ const projects = [
   const documents = [
     {
       id: 1,
-      name: "Product Management Resume",
+      name: "AI Engineer / Applied AI Engineer Resume",
       type: "PDF",
       file: profile.resumeFile
     }
